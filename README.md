@@ -60,11 +60,6 @@ A digital platform connecting farmers with agricultural equipment owners, making
 
 **Technologies:** Java, Spring Boot, React, Next.js, PostgreSQL
 
-### 📜 PramanX — Digital Certificate Verification System
-
-A digital certificate issuance and verification platform designed to prevent certificate tampering using QR codes and SHA-256 hashing.
-
-**Technologies:** Java, Spring Boot, React, MySQL
 
 ### 🌱 KisanAI — AI-Powered Smart Farming Platform
 
@@ -72,9 +67,6 @@ An agricultural technology project combining artificial intelligence, weather in
 
 **Technologies:** Next.js, Gemini AI, Tailwind CSS, Leaflet
 
-### 📊 DataVault — Smart Data Quality & Validation Platform
-
-A platform designed to identify missing, duplicate and invalid data while simplifying data cleaning and validation.
 
 ---
 
